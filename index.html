@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shahad Alkhawlani · Portfolio</title>
+  <meta name="description" content="Portfolio of Shahad Alkhawlani — projects, experience, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home">SA</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section id="home" class="hero">
+      <h1><span class="hi">Hi, I'm</span> <br/> <span class="name">Shahad Alkhawlani</span></h1>
+      <p class="tagline">IT & Cybersecurity student · Public Health professional · Researcher</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See Projects</a>
+        <a class="btn ghost" href="assets/Resume.pdf" target="_blank" rel="noreferrer">Download Resume</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        I'm an exercise science and public health professional pivoting into IT/Cybersecurity. I enjoy building practical tools, simplifying complex topics, and working on privacy-preserving data projects.
+      </p>
+      <ul class="badges">
+        <li>Web Dev</li><li>Cybersecurity</li><li>Public Health</li><li>Data Analysis</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid projects">
+        <article class="card">
+          <h3>Travel Planner Tool</h3>
+          <p>Create and share custom itineraries with integrated booking options for flights, stays, and attractions.</p>
+          <div class="tags"><span>JavaScript</span><span>UX</span></div>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer">Live</a>
+          <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Code</a>
+        </article>
+
+        <article class="card">
+          <h3>Malware Analysis Dashboard</h3>
+          <p>Static & dynamic analysis in a sandbox; IOCs, mitigation steps, and a brief report.</p>
+          <div class="tags"><span>Security</span><span>Python</span></div>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer">Slides</a>
+          <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Code</a>
+        </article>
+
+        <article class="card">
+          <h3>Cryptographic Data Sharing (Capstone)</h3>
+          <p>Exploring Secure Multi‑Party Computation & Homomorphic Encryption for privacy‑preserving analytics.</p>
+          <div class="tags"><span>Research</span><span>Crypto</span></div>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer">Paper</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="when">2025 — Present</div>
+          <div class="what"><strong>Intern, Vienna Health Urgent Care</strong><br/>Healthcare operations & patient care support.</div>
+        </div>
+        <div class="item">
+          <div class="when">2013 — 2024</div>
+          <div class="what"><strong>Operating Room Nurse</strong><br/>Multi‑role OR experience; teamwork and systems thinking.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Open to internships and project collaborations.</p>
+      <ul class="contact">
+        <li><a href="mailto:your_email@marymount.edu">your_email@marymount.edu</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a></li>
+      </ul>
+      <form id="contact-form" class="contact-form" onsubmit="return false;">
+        <input type="text" placeholder="Your name" required/>
+        <input type="email" placeholder="Your email" required/>
+        <textarea rows="4" placeholder="Your message" required></textarea>
+        <button class="btn primary" type="submit">Send (demo)</button>
+        <p class="muted">This is a demo form. Replace with your preferred contact method.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Shahad Alkhawlani · Built with GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
